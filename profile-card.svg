@@ -95,7 +95,7 @@
       <rect x="664" y="158" width="108" height="66" fill="#12151a" stroke="#232830" stroke-width="1"/>
       <rect x="664" y="158" width="108" height="3" fill="#e8923a"/>
       <text x="673" y="177" font-size="10" fill="#e8923a">peer</text>
-      <text x="673" y="192" font-size="10" fill="#aab2bd">9ASJ&#8230;F9B1</text><path d="M676 210L700 201L722 212L746 202L760 209" fill="none" stroke="#e8923a" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3 3"/><rect x="674" y="208" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="698" y="199" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="720" y="210" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="744" y="200" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="758" y="207" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="-2" y="-2" width="4" height="4" fill="#ffffff" opacity="0.9"><animateMotion path="M676 210L700 201L722 212L746 202L760 209" dur="2.4s" repeatCount="indefinite"/></rect>
+      <text x="673" y="192" font-size="10" fill="#aab2bd">9A3J&#8230;F9B1</text><path d="M676 210L700 201L722 212L746 202L760 209" fill="none" stroke="#e8923a" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3 3"/><rect x="674" y="208" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="698" y="199" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="720" y="210" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="744" y="200" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="758" y="207" width="4" height="4" fill="#e8923a" fill-opacity="0.8"/><rect x="-2" y="-2" width="4" height="4" fill="#ffffff" opacity="0.9"><animateMotion path="M676 210L700 201L722 212L746 202L760 209" dur="2.4s" repeatCount="indefinite"/></rect>
     </g>
     <rect x="0" y="0" width="800" height="260" fill="url(#vignette)"/>
     <rect x="0" y="-60" width="800" height="60" fill="url(#scan)">
@@ -103,7 +103,7 @@
     </rect>
     <rect x="0" y="238" width="800" height="22" fill="#14171b"/>
     <rect x="0" y="238" width="800" height="1" fill="#232830"/>
-    <text x="14" y="253" font-size="12" fill="#7d8590">~/FavnyWasTaken/README.md</text>
+    <text x="14" y="253" font-size="12" fill="#7d8590">~/Favny/README.md</text>
     <text x="786" y="253" text-anchor="end" font-size="12" fill="#5c636d">+hardened -systemd  |  ed25519  |  utc</text>
   </g>
   <rect x="1" y="1" width="798" height="258" fill="none" stroke="#2a2f37" stroke-width="2"/>
